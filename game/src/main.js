@@ -1,4 +1,5 @@
 // Starforge Duel entry point: input, turn flow, screenshot staging.
+// Keyboard: 1-8 select a card, Q/W/R choose the lane, E ends the turn.
 // Click a hand card to select it, click a glowing lane to play it,
 // END TURN (or E) strikes with your board, then Vex answers.
 import { newGame, playCard, strikePhase, startTurn, resonance } from './state.js';
